@@ -32,11 +32,11 @@ export default function AppsPrivacy() {
           App privacy policy
         </h1>
         <div className="w-full prose dark:prose-dark max-w-none">
-          <p>Last updated: 27 November 2026</p>
+          <p>Last updated: 30 November 2026</p>
           <p>
-            This policy covers the apps I build and publish under my own name. It
-            says, app by app, what stays on your device, what leaves it, where it
-            goes and why.
+            This policy covers the apps I, Mahir Şentürk, build and publish under
+            my own name. It says, app by app, what stays on your device, what
+            leaves it, where it goes and why.
           </p>
 
           <h2>What is true for all of them</h2>
@@ -45,8 +45,23 @@ export default function AppsPrivacy() {
             <li>None of them shows ads or includes third-party analytics or tracking SDKs.</li>
             <li>I do not sell or share data with data brokers or advertisers.</li>
             <li>Purchases go through Apple. I receive no payment details, only Apple&apos;s standard sales reports.</li>
+            <li>The apps set no cookies.</li>
             <li>Data an app keeps on your device is removed when you delete the app, apart from copies in your own iCloud or device backups.</li>
+            <li>Permissions such as camera, microphone and location are asked for by iOS before first use and can be turned off at any time in Settings.</li>
           </ul>
+          <h2>Children</h2>
+          <p>
+            The Bino apps (Kids Safe Image Search, Read Along and Word Safari) are
+            made for children, follow Apple&apos;s Kids Category rules and are
+            designed to meet COPPA and the GDPR rules for children&apos;s data. I do
+            not knowingly collect personal information from children. Read Along
+            and Word Safari send nothing to me. Image Search sends only what a
+            search needs, described in its section below, and I keep nothing that
+            identifies a child, so there is nothing about your child on my servers
+            to request, correct or delete. In every Bino app a parental gate comes
+            before any purchase, restore or link out of the app. My other apps are
+            not aimed at children.
+          </p>
 
           <h2>The apps</h2>
           <ul>
@@ -81,7 +96,7 @@ export default function AppsPrivacy() {
           <h2>Changes and contact</h2>
           <p>
             When an app starts handling data differently, this page changes
-            with it and the date above moves. For anything not answered here,
+            with it, before the change ships, and the date above moves. For anything not answered here,
             write to <a href="mailto:m@mhrsntrk.com">m@mhrsntrk.com</a>. You can
             ask what I hold about you and have it deleted. Back to the{' '}
             <Link href="/swissknife">Swiss Knife</Link>.
