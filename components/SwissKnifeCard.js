@@ -39,6 +39,10 @@ const icons = {
     alt: 'Bino Kids Read Along app icon',
     className: 'rounded-2xl'
   },
+  'super-app': {
+    src: '/static/icons/super-app.png',
+    alt: 'Super App icon, a pixel-art red S on a silver tile'
+  },
   'copy-center': {
     src: '/static/icons/copy-center.png',
     alt: 'Copy Center app icon, a pixel-art printer on a grey tile'

@@ -195,6 +195,14 @@ export default function Home({ allPosts, totalPosts, reports, totalReports }) {
             height="120"
           />
           <SwissKnifeCard
+            title="Super App: One Menu-Bar App for Your Mac"
+            description="Gestures, window shortcuts, screenshots, clipboard history and a drag shelf in one free, open source Mac app. Desk Handoff moves your trackpad, mouse and headphones between two Macs on one monitor."
+            href="/apps/super-app"
+            icon="super-app"
+            width="120"
+            height="120"
+          />
+          <SwissKnifeCard
             title="Light Wallet — SSI Developer Wallet"
             description="A free iOS wallet for SSI developers: OID4VCI 1.0 and OID4VP 1.0 with dc+sd-jwt, did:key, and a live protocol trace that hides nothing. Tap to view on the App Store."
             href="https://apps.apple.com/app/id6755690506"
