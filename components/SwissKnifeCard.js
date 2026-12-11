@@ -40,7 +40,7 @@ const icons = {
     className: 'rounded-2xl'
   },
   'super-app': {
-    src: '/static/icons/super-app.png',
+    src: '/static/icons/super-app-v2.png',
     alt: 'Super App icon, a pixel-art red S on a silver tile'
   },
   'copy-center': {
